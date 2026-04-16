@@ -1,0 +1,21 @@
+# ninja log v6
+136	383	7956976807989558	CMakeFiles/pointer.dir/1/utils.cpp.obj	1e9026c13e4916a
+123	394	7956976807858207	CMakeFiles/hello.dir/main.cpp.obj	34416ba29df492b6
+158	467	7956976808197626	CMakeFiles/strings.dir/1/utils.cpp.obj	9f9f338c3a7dbd7c
+109	493	7956976807712434	CMakeFiles/modules.dir/1/utils.cpp.obj	7fff1c159648fbc1
+147	542	7956976808089176	CMakeFiles/arrays.dir/1/utils.cpp.obj	9cf1f543c68ad3f6
+133	832	7956976807949401	CMakeFiles/pointer.dir/2/pointer.cpp.obj	a2d3c78a59f423f4
+144	839	7956976808069107	CMakeFiles/arrays.dir/2/arrays.cpp.obj	bea66bb455423b53
+155	846	7956976808176368	CMakeFiles/strings.dir/2/strings.cpp.obj	c75b0027489d6876
+161	874	7956976808232972	CMakeFiles/complex.dir/3/main.cpp.obj	afcd2c86d7bd816a
+127	892	7956976807888424	CMakeFiles/hello.dir/1/hello.cpp.obj	eecdb782cd83d913
+11	949	7956976806712208	CMakeFiles/modules.dir/1/modules.cpp.obj	872a01e2bfe0a232
+116	971	7956976807775730	CMakeFiles/in-out.dir/1/in-out.cpp.obj	9b13c45ee2d4e437
+165	1083	7956976808266083	CMakeFiles/Strings.dir/4/main.cpp.obj	c9cd220ee0762755
+832	1183	7956976814945032	pointer.exe	85537bbd2ded0b5a
+846	1185	7956976815088614	strings.exe	f2263b289e2a1710
+839	1193	7956976815013630	arrays.exe	ee3bb93d02a16780
+875	1214	7956976815373472	complex.exe	3dea28f6d249337a
+892	1222	7956976815539542	hello.exe	64ca0e5687be89aa
+950	1265	7956976816121700	modules.exe	8aa3445fdd611499
+971	1289	7956976816342116	in-out.exe	56e9b73facc09834

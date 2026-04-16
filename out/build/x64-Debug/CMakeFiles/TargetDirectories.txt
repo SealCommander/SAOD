@@ -1,0 +1,10 @@
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/modules.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/in-out.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/hello.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/pointer.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/arrays.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/strings.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/complex.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/Strings.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+D:/ClionProject/SAOD/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
